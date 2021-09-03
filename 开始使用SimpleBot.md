@@ -20,7 +20,7 @@ func main() {
 	b = bot.New(driver.NewWsDriver(addr, token))
 	//添加事件处理函数，这里添加一个群消息处理函数
 	b.Attach(&bot.GroupMsgHandler{
-        //优先级，数值越小越先
+        //优先级，数值越大越先
 		Priority: 1,
         //事件处理函数
 		F:justReply,
